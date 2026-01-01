@@ -1,4 +1,4 @@
-# MathLang: A tiny word-based math language
+# WordCalc: A tiny word-based math language
 
 # Dictionary to convert number words to integers
 WORD_TO_NUMBER = {
